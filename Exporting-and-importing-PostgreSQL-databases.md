@@ -4,6 +4,10 @@ To export the database open a `cmd` or `bash` shell in the directory you want to
 pg_dump dbname | gzip > filename.gz
 ```
 This will create a compressed version of the database.
+To export only one table you can do:
+```
+pg_dump -t schemaname.tablename dbname | gzip > filename.gz
+```
 ## Importing a PostgreSQL database
 To import a database first create a new database in your local PostgreSQL by logging into the SQL shell and run:
 ```
