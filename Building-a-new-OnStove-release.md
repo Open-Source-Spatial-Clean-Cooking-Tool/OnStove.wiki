@@ -6,7 +6,7 @@
 
 # Steps to follow to publish in conda-forge (found [here](https://conda-forge.org/docs/maintainer/adding_pkgs.html)):
 
-1. After having the recipe ready, and making the release in GitHub, download the tar.gz file and get the sha256 with: curl -sL https://github.com/username/reponame/archive/vX.X.X.tar.gz | openssl sha256, update the recipe.
+1. After having the recipe ready, and making the release in GitHub, download the tar.gz file and get the sha256 with: `curl -sL https://github.com/Open-Source-Spatial-Clean-Cooking-Tool/OnStove/archive/refs/tags/v0.1.5.tar.gz | openssl sha25`, update the recipe.
 1. Fork and clone the [staged-recipes](https://github.com/conda-forge/staged-recipes) repository from GitHub.
 1. Checkout a new branch from the staged-recipes main branch.
 1. Through CLI, cd inside the ‘staged-recipes/recipes’ directory.
