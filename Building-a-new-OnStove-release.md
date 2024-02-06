@@ -1,6 +1,6 @@
 # Steps to build the package locally:
 1. `cd` to the folder where you have the recipe and run : `conda-build -c conda-forge .`
-1. After the build succeeds, copy the `noarch` folder created with your package found inside the `conda-bld` folder of your miniconda3 installation. Then you can install the package with: `conda create -n onstove-test -c conda-forge -c ./noarch onstove`
+1. After the build succeeds, you can install the local package with: `conda create -n onstove -c conda-forge --use-local onstove`
 1. If there are problems with the build, you can purge it with: `conda build purge` or `conda build purge-all`
 1. If you still have problems, clear all the build packages and tarballs with: `conda clean --packages --tarballs`
 
